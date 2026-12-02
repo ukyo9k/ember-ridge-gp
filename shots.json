@@ -1,0 +1,1 @@
+[{"name":"1-start.png","query":"?shot=start","virtual_time_budget_ms":2000},{"name":"2-play.png","query":"?shot=play","virtual_time_budget_ms":6000},{"name":"3-end.png","query":"?shot=end","virtual_time_budget_ms":2000}]
